@@ -1,0 +1,14 @@
+<nav class="bg-white shadow-md px-6 py-4 flex justify-between items-center">
+  <div class="flex items-center space-x-4">
+    <h1 class="text-2xl font-bold text-blue-600">Inventory Management</h1>
+  </div>
+  
+  <div class="flex items-center space-x-4">
+    <span class="text-gray-700" *ngIf="currentUser">{{ currentUser.name }}</span>
+    <button 
+      (click)="logout()" 
+      class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition">
+      Cerrar sesión
+    </button>
+  </div>
+</nav>

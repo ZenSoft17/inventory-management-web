@@ -1,0 +1,13 @@
+<div *ngIf="!showLayout">
+  <router-outlet></router-outlet>
+</div>
+
+<div *ngIf="showLayout" class="flex flex-col h-screen">
+  <app-navbar></app-navbar>
+  <div class="flex flex-1 overflow-hidden">
+    <app-sidebar></app-sidebar>
+    <main class="flex-1 overflow-y-auto bg-gray-50">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>
